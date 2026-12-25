@@ -83,12 +83,7 @@ A web project built as part of my web development journey.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dikshay9369&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" />
-<img src="https://streak-stats.demolab.com?user=dikshay9369&theme=tokyonight&hide_border=true" width="49%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dikshay9369&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshay9369&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://streak-stats.demolab.com?user=dikshay9369&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
