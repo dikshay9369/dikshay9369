@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:00C9FF&height=260&section=header&text=DIKSHAY%20CHANDRA&fontSize=56&fontColor=ffffff&stroke=00C9FF&strokeWidth=1&animation=fadeIn&desc=Turning%20raw%20data%20into%20clear%20answers&descSize=18&descAlignY=68" width="100%" />
+<img src="banner.png" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=00C9FF&center=true&vCenter=true&width=600&lines=Data+Analyst+in+the+making;Web+Developer;AI+Explorer;Learning.+Building.+Levelling+up." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=FF40A0&center=true&vCenter=true&width=600&lines=Data+Analyst+in+the+making;Web+Developer;AI+Explorer;Learning.+Building.+Levelling+up." />
 
 <br/>
 
-![Location](https://img.shields.io/badge/Dehradun,_India-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00C9FF)
-![Views](https://komarev.com/ghpvc/?username=dikshay9369&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS)
+![Location](https://img.shields.io/badge/Dehradun,_India-0D1117?style=for-the-badge&logo=googlemaps&logoColor=FF40A0)
+![Views](https://komarev.com/ghpvc/?username=dikshay9369&style=for-the-badge&color=FF40A0&label=PROFILE+VIEWS)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://www.linkedin.com/in/dikshay-chandra-66244b451/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00C9FF)](mailto:dikshaychandra7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF40A0)](mailto:dikshaychandra7@gmail.com)
 
 </div>
 
@@ -18,17 +18,20 @@
 
 ## ⚡ WHO AM I
 
-```python
-class DikshayChandra:
-    location  = "Dehradun, Uttarakhand"
-    education = "B.A."
-    roles     = ["Data Analyst", "Web Developer", "AI Explorer"]
-    interests = ["Data", "Tech", "AI"]
-    learning  = ["Data Analytics", "Data Science", "Web Development"]
-
-    def mission(self):
-        return "Turn raw data into decisions that matter."
+```sql
+SELECT * FROM humans WHERE name = 'Dikshay Chandra';
 ```
+
+| 🔑 column | 📄 value |
+|---|---|
+| `location` | Dehradun, Uttarakhand 🏔️ |
+| `education` | B.A. |
+| `role` | Data Analyst · Web Developer · AI Explorer |
+| `interests` | Data · Tech · AI |
+| `learning_now` | Data Analytics · Data Science · Web Development |
+| `mission` | Turn raw data into decisions that matter |
+
+`1 row returned. Still updating...` ⏳
 
 ---
 
@@ -73,7 +76,7 @@ flowchart LR
 
 A web project built as part of my web development journey.
 
-[![View Project](https://img.shields.io/badge/View_Project-00C9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/dikshay9369/Comfort-CornerDDN)
+[![View Project](https://img.shields.io/badge/View_Project-FF40A0?style=for-the-badge&logo=github&logoColor=black)](https://github.com/dikshay9369/Comfort-CornerDDN)
 
 </div>
 
@@ -93,6 +96,6 @@ A web project built as part of my web development journey.
 
 ### "Data tells a story. I'm learning to read it."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:203A43,100:0F2027&height=130&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF40A0,50:8C5AFF,100:28AAFF&height=130&section=footer" width="100%" />
 
 </div>
